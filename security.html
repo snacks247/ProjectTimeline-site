@@ -1,0 +1,10 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><style>body{font:16px/1.6 system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 20px;color:#172B4D}h1,h2{color:#091E42}a{color:#0C66E4}</style><title>ProjectTimeline – Security Policy</title></head><body>
+<h1>Security Policy – ProjectTimeline for Confluence</h1><p>Last updated: 10 December 2026</p>
+<p>Provider: snacks247, Graz, Austria. Security contact: <a href="mailto:it@snacks247.at">it@snacks247.at</a></p>
+<h2>Architecture</h2><p>ProjectTimeline is an Atlassian Forge app that runs entirely on Atlassian infrastructure. It has no external servers, makes no outbound requests to third parties and loads no external scripts, fonts or CDNs. Data is stored only in Forge hosted storage within your Atlassian site.</p>
+<h2>Permissions</h2><p>The app requests only the scopes it needs: <code>storage:app</code> (plan data), <code>read:jira-work</code> (read-only status of linked Jira work items) and <code>read:confluence-content.summary</code>. It never asks for passwords, API tokens or other shared secrets.</p>
+<h2>Secure development</h2><ul><li>User input is rendered as text, never as HTML.</li><li>Content Security Policy enforced by Forge; no inline remote content.</li><li>Dependencies are kept minimal and updated regularly.</li><li>Changes are reviewed and tested before release.</li></ul>
+<h2>Reporting a vulnerability</h2><p>Please report suspected security issues to <a href="mailto:it@snacks247.at">it@snacks247.at</a> with a description and steps to reproduce. Please do not disclose the issue publicly until we have fixed it.</p>
+<p>We acknowledge reports within 3 business days and aim to fix critical issues within 4 weeks, in line with the Atlassian Marketplace security bug fix policy.</p>
+<h2>Incident response</h2><p>If a security incident affects customers, we will notify affected customers and Atlassian without undue delay, and in any case within 72 hours of becoming aware of it.</p>
+<h2>Changes</h2><p>We will publish changes to this policy on this page.</p></body></html>
